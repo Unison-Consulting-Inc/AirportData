@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T19:18:51",
+  "generated_at": "2026-12-11T05:14:03",
   "overall": {
     "min_period": "1990Q1",
     "max_period": "2026Q3",
@@ -656,7 +656,8 @@
         "2026-04",
         "2026-05",
         "2026-06",
-        "2026-07"
+        "2026-07",
+        "2026-08"
       ],
       "notes": [
         "Native 40% sample; divide PAX by 0.40 to weight to 100%.",

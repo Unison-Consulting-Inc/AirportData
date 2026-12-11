@@ -2810,5 +2810,13 @@
     "downloaded_at": "2026-11-15T18:42:53",
     "rows": 381593,
     "file": "t100_seg/t100_seg_2026.parquet"
+  },
+  {
+    "dataset": "od40",
+    "year": 2026,
+    "month": 8,
+    "downloaded_at": "2026-12-11T05:13:32",
+    "rows": 12604064,
+    "file": "od40/month/od40_2026_08.parquet"
   }
 ]
